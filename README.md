@@ -107,3 +107,5 @@ FOR A PARTICULAR PURPOSE.
 Fenix uses [JUCE](https://juce.com) under the AGPLv3, the VST 3 SDK (MIT) and LV2 (ISC).
 Ready-made builds for Windows, macOS and Linux are on the [Releases](../../releases) page, and pay-what-you-want on
 [Gumroad](https://fenrikos.gumroad.com/l/fenix).
+
+Developed with the help of LLM coding tools.
